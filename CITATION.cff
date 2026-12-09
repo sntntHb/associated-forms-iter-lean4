@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Infinite-Family Resolution of Isaev's Open Problem 3.16 on Iterated Associated Forms (arXiv:1803.04005v1)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/associated-forms-iter-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
