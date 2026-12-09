@@ -1,0 +1,23 @@
+{
+  "title": "Infinite-Family Resolution of Isaev's Open Problem 3.16 on Iterated Associated Forms (arXiv:1803.04005v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) infinite-family resolution of Open Problem 3.16 in A. V. Isaev, Associated forms: current progress and open problems (arXiv:1803.04005v1, ARXM-30084).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1803.04005",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
